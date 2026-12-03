@@ -1,0 +1,25 @@
+{
+  "id": "com.echomusic.lossless",
+  "name": "BitChord Hi-Res Max & Lossless",
+  "version": "1.6.1",
+  "resources": ["search", "stream"],
+  "allowDownloads": 1,
+  "checkValidLossless": 0,
+  "settings": [
+    {
+      "key": "quality",
+      "type": "select",
+      "default": "max",
+      "options": [
+        { "label": "Max Auto (Hi-Res 24-bit/192kHz → Lossless → Best)", "value": "max" },
+        { "label": "Dolby Atmos + Hi-Res Max (Auto Fallback)", "value": "atmos" },
+        { "label": "Hi-Res Lossless (24-bit / up to 192 kHz FLAC)", "value": "hires" },
+        { "label": "Lossless CD (16-bit / 44.1 kHz FLAC)", "value": "lossless" },
+        { "label": "High (320 kbps MP3 / AAC)", "value": "high" },
+        { "label": "Medium (192 kbps MP3)", "value": "medium" },
+        { "label": "Low (128 kbps MP3)", "value": "low" },
+        { "label": "Minimum (64–96 kbps)", "value": "lowest" }
+      ]
+    }
+  ]
+}

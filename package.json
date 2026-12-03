@@ -1,0 +1,26 @@
+{
+  "name": "bitchord-lossless-extension",
+  "version": "1.6.1",
+  "private": true,
+  "description": "Self-hosted Hi-Res Max (24-bit/192kHz FLAC, Dolby Atmos, 16-bit Lossless, MP3 320/192/128/64) audio addon for BitChord on Vercel Edge & Cloudflare Workers.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RaulKong878/bitchord-lossless-extension.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "test": "tsx --test test/**/*.test.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
